@@ -1,0 +1,8 @@
+{
+  "name": "monarca-fuente",
+  "private": true,
+  "type": "module",
+  "description": "Arma index.html (español e inglés), el favicon y el código QR de la página.",
+  "scripts": { "armar": "node armar.mjs" },
+  "devDependencies": { "qrcode": "1.5.4" }
+}
